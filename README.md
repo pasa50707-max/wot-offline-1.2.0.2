@@ -13,3 +13,4 @@ Custom offline server emulator and hangar mod for **World of Tanks 1.2.0.2**.
 1. Download `wot-offline-1.2.0.2.zip` from this repository.
 2. Extract the `res_mods` (and `dev` if needed) folders into your World of Tanks `1.2.0.2` root directory.
 3. Launch `WorldOfTanks.exe`.
+![Uploading image.png…]()
