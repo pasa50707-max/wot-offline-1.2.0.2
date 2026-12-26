@@ -1,13 +1,12 @@
 # wot-offline-1.2.0.2
 # WoT Offline 1.2.0.2
 
-Custom offline server emulator and hangar mod for **World of Tanks 1.2.0.2**.
-
-## Current Features
+## Current Features (v0.1.0 Alpha)
 - Full offline hangar access without official servers
-- Tier X vehicles and crew loading
-- Working modules, shells, equipment, and consumables setup
-- Custom map selector and local battle initialization (WIP)
+- Tier X vehicles, 100% crew, equipment & consumables display
+- Custom map selector prototype (WIP)
+- Interactive hangar actions (equip/switch modules, shop, research) are not implemented yet
+
 
 ## Installation
 1. Download `wot-offline-1.2.0.2.zip` from this repository.
